@@ -7,11 +7,19 @@ Login page contains<br>
 ### 2 inputs
 * email
 * password
+### 1 button
+* submit<br> 
+### 1 link
+* Forgot password? <br>
 
 <b>email</b> field expects a valid email <br>
 <b>password</b> field expects a string, that should be 6 or more symbols, it can contain any symbol.
-### 1 submit button
-* submit 
+
 After click on <b>submit button</b> request will be sended to server in case of valid input fields.<br>
-If field are not valid, you will received next message
+If fields are not valid, you will receive next message.
 ![Wrong email or password](https://github.com/staspitsyk/lms_wiki_images/blob/master/wrong%20password.png)
+If process of login was successful, you will be redirected to
+[dashboard](http://localhost:3000/dashboard)<br>
+If process of login was successful server will send back a response. Response contains 1 field - <b>token<b>
+Token will be saved in Local Storage
+![Token details](https://github.com/staspitsyk/lms_wiki_images/blob/master/token%20details.png)
