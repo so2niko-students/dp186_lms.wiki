@@ -1,4 +1,3 @@
 Use this link to get the Login page
 [Login page](http://localhost:3000/login)
 ![Login page](https://photos.google.com/u/2/photo/AF1QipPeT8AnmcaAjXAnsAxZJ6LTSGlcGjBVPYByVopM)
-![](https://www.google.com.ua/search?hl=ru&authuser=0&tbm=isch&sxsrf=ALeKk00to3gksKlJdt0TmfI2CA-BaeZDqQ%3A1588604300705&source=hp&biw=1920&bih=969&ei=jC2wXovqJ4n9rgTTl5TgBQ&q=%D0%B4%D0%BE%D0%B1%D0%B5%D1%80%D0%BC%D0%B0%D0%BD&oq=&gs_lcp=CgNpbWcQARgDMgcIIxDqAhAnMgcIIxDqAhAnMgcIIxDqAhAnMgcIIxDqAhAnMgcIIxDqAhAnMgcIIxDqAhAnMgcIIxDqAhAnMgcIIxDqAhAnMgcIIxDqAhAnMgcIIxDqAhAnUABYAGDEFGgBcAB4AIABAIgBAJIBAJgBAKoBC2d3cy13aXotaW1nsAEK&sclient=img#imgrc=YyN4-kmMY00wGM)
