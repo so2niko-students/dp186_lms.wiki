@@ -34,3 +34,10 @@ Student registration page contains<br>
 <b>Phone number</b> expects valid phone number in format +380960104688 <br><br>
 <b>Password</b> field expects a string, that should be 6 or more symbols, it can contain any symbol.<br><br>
 <b>Confirm password</b> field expects a string, that exactly matches Password field <br><br>
+After click on submit button request will be sended to server in case of valid input fields.
+If fields are not valid, you will receive next message.
+![Not valid form](https://github.com/staspitsyk/lms_wiki_images/blob/master/Student%20registration%20invalid%20form.png)
+If request was sended, but something went wrong, You will get notifications about it.
+![400 error](https://github.com/staspitsyk/lms_wiki_images/blob/master/Registration%20student%20error.png)
+If process of student registration was successful, you will get next UI content(04.05.2020)
+![registration success](https://github.com/staspitsyk/lms_wiki_images/blob/master/Registration%20student%20success.png)
